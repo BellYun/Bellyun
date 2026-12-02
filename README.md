@@ -28,12 +28,6 @@ Frontend Developer
 - **Canvas 메모리 63.2% 절감**: 50페이지 렌더링 시 LRU 캐시 및 `canvas.width=0` 초기화로 **메모리 증가분 1.46GB ➔ 539MB** 통제
 - **테스트 기반 CI**: 핵심 사용자 시나리오를 Vitest 명세로 고정하고 GitHub Actions 자동 검증 구축
 
-### [QuickSplit](https://quick-split-delta.vercel.app/)
-모임 총무를 위한 1인 완결형 정산 PWA
-*Next.js 15, React 19, Gemini 2.5 Flash Vision, PWA, Tailwind CSS*
-- **Gemini 비전 OCR 파이프라인**: 캔버스 사전 압축으로 Vercel 4.5MB 제한을 극복하고, OpenAPI 3.0 `responseSchema`로 1원 단위 데이터 무결성 보장
-- **어필리에이트 뷰어빌리티 계측**: `IntersectionObserver` 기반으로 화면에 50% 이상 노출된 시점만 측정하는 유효 노출 및 전환율(CTR) 트래킹 파이프라인 구축
-
 ## Open Source Contributions
 
 ### Nuxt Ecosystem
